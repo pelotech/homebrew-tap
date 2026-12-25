@@ -3,8 +3,8 @@ class Smolbento < Formula
   homepage "https://github.com/pelotech/smolbento"
   # Prebuilt release tarballs (cosign signatures are verified when the formula is bumped);
   # Homebrew reads the version from these urls.
-  url "https://github.com/pelotech/smolbento/releases/download/v0.47.9/smolbento-aarch64-apple-darwin.tar.gz"
-  sha256 "352785c006f857d0bb0508db684e2150787aa9c3e959a0ba9b23f14abc37cb2b"
+  url "https://github.com/pelotech/smolbento/releases/download/v0.47.10/smolbento-aarch64-apple-darwin.tar.gz"
+  sha256 "a17300163ce46cd4f0a0923250c22c3dc9bc54ed504e59a7eda29ab8340ac231"
   license "Apache-2.0"
 
   livecheck do
@@ -22,12 +22,12 @@ class Smolbento < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/pelotech/smolbento/releases/download/v0.47.9/smolbento-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "34062304ed9b1db0a43bf6163d71f519d3221d9ac996eb1cd9ebb9471d981d29"
+      url "https://github.com/pelotech/smolbento/releases/download/v0.47.10/smolbento-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "929a9d3bf3c9c3e5fc3df13d8f8bd7cf769fc9b0bd147398b3bce26320c575f3"
     end
     on_intel do
-      url "https://github.com/pelotech/smolbento/releases/download/v0.47.9/smolbento-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "79bd4f968ddbd37e3ca4ca9d9ac655c756bcfb8bc425a8f6ae4fda5e4c23cce5"
+      url "https://github.com/pelotech/smolbento/releases/download/v0.47.10/smolbento-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f28acfdbb98ff0cb3800f7aee0518ba620da86a1292efd6b2c8f3e5d472b31e0"
     end
   end
 
